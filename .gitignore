@@ -1,0 +1,24 @@
+# Binarios compilados y ejecutables
+sjf
+*.exe
+*.out
+*.app
+*.bin
+
+# Archivos objeto y depuracion
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dSYM/
+*.stackdump
+
+# Archivos temporales y del sistema operativo
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuraciones locales de IDE
+.vscode/
+.idea/
